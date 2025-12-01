@@ -1,0 +1,5 @@
+node_modules/
+*.log
+*.env
+eaubot.db
+.DS_Store
